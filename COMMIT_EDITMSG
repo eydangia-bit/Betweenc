@@ -1,0 +1,9 @@
+Fix error when publishing comments in the community section
+
+Update API request functions to correctly pass method and URL parameters for creating and liking comments.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 5265fc92-ed49-4249-ae78-6e2818c5b58e
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: ad0263fd-e428-4a5e-8cad-ce67d2a1ebc7
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/88e88919-76be-4447-ace6-6179f8c9b082/5265fc92-ed49-4249-ae78-6e2818c5b58e/toYVQGN
